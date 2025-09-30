@@ -1,0 +1,36 @@
+# Environment and credentials
+*.env
+.env
+
+# Logs
+*.log
+
+# Generated data files
+*.csv
+*.png
+
+# Generated report directories - date format YYYYMMDD-HHMM
+[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]-[0-9][0-9][0-9][0-9]/
+
+# Dashboard directory
+dashboard/
+
+# Python virtual environments
+.venv
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
